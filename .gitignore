@@ -1,0 +1,33 @@
+# Sensitive config (contains API keys, tokens)
+openclaw.json
+openclaw.json.*
+
+# Logs
+*.log
+gateway.log
+
+# Session data (contains conversation history)
+agents/*/sessions/*.jsonl
+agents/*/sessions/sessions.json
+
+# Telegram auth/session data
+telegram/
+
+# Browser user data
+browser/openclaw/user-data/
+
+# Device tokens
+devices/
+
+# Cache and temp files
+*.tmp
+update-check.json
+
+# OS files
+.DS_Store
+
+# Identity/device tokens
+identity/
+
+# Cron run history
+cron/runs/
